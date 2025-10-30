@@ -62,12 +62,28 @@ Yeah i know, that's allota attributes.
 
 This function fills up the specified area with a specified character. **With mode set to 1 or "solid"**, it fills the whole area with your specified character without mercy towards other foreigners. **Mode set to 2 or "outline"** it draws a border in the specified area blocking out the foreigners from fresh air and freedom. **Mode set to anything else** prints you out a nice little fuck you :)
 
-**Note: the starting x and y should be the top left corner and and finish x and y at the bottom left corner of your wanted area** otherwise instead if filling up the area i will delete your system 32 folder 
+**Note: the starting x and y should be the top left corner and and finish x and y at the bottom left corner of your wanted area** otherwise instead if filling up the area i will fill up the area also lol
 
 # Adding text
 
 To add text, use `text(<x>, <y>, <max width>, <your text>)`
 
 It adds text to your specified location by the specified width. **The x and y is where the text will start. Max width is the maximum width the text would go** before wanting another shot from the vape because oxigen tastes like shit.
+
+# Drawing a line
+
+For that, `line(<starting x>, <starting_y>, <finish x>, <finish y>, <character>)` is used.
+
+It draws a line man, a line, peak human engineering!!1!!11
+
+# Grouping
+
+To group an area, use `group(<starting x>, <starting_y>, <finish x>, <finish y>, <name>)`
+
+Now when you grouped an area, you can do stuff with it! Like:
+- Pasting it to a position: `insertGroup(<x>, <y>, <group name>)`
+- Moving the group by a value: `moveGroup(<group name>,<by x>,<by y>)`
+
+yey so prakrikal yes yes, i'll add more functions tho! Trust.
 
 Thank you for your interest towards this project!
